@@ -49,10 +49,10 @@
 
 | 발표자료 | 노트북에서 대응하는 분석 | 발표 쪽 |
 |---|---|---:|
-| 연구 질문과 표본 | 표본 선정, 중복 점검, 경과시간·발병 시간대 계산 | 3–6 |
+| 연구 배경·질문과 표본 | 표본 선정, 중복 기록 1건 제외, 경과시간·발병 시간대 계산 | 2–6 |
 | 센터 종별 분류 성능 | 두 주증상 열을 결합한 여섯 모델의 시험 성능과 혼동행렬 | 7 |
 | 주증상 정보의 기여 | LightGBM의 주증상 입력 조건별 5겹 교차검증 | 8 |
-| 변수 기여도와 결론 | SHAP 요약, 사후 확정 변수와 외부 검증의 한계 | 9–13 |
+| 변수 기여도와 결론 | SHAP 요약, 기관 환경 변수·사후 확정 변수·대표성의 한계와 연구 기여 | 9–11 |
 
 **ICT플랫폼학회 2026 동계학술대회 및 기술세미나** · 2026년 12월 3일 발표자료 · 발표자료 표기 저자 이소정, 남채민, 문지훈. [발표자료 PDF](visualization/conference-slides.pdf)
 
@@ -68,11 +68,11 @@ cd code
 python -m jupyterlab nedis-study.ipynb
 ```
 
-4. JupyterLab에서 Python 커널을 선택하고 **Run → Run All Cells**를 실행한다. 첫 코드 셀이 분석과 파일 생성을 담당하고, 이어지는 두 코드 셀이 최종 표본의 중복과 학습·시험 간 동일 입력을 점검한다.
-5. `code/NEDIS_results/`에 CSV·600 dpi PNG·한국어 요약이, `code/NEDIS_all.zip`에 결과 묶음이 생성된다. ZIP 안의 자동 생성 노트북에는 첫 코드 셀이 담긴다. 두 중복 점검까지 수행하는 전체 연구 코드는 [이 저장소의 노트북](code/nedis-study.ipynb)에 있다.
+4. JupyterLab에서 Python 커널을 선택하고 **Run → Run All Cells**를 실행한다. 분석 코드 셀이 데이터 전처리부터 모델 평가, 그림 및 파일 생성까지 수행한다.
+5. `code/NEDIS_results/`에 CSV·600 dpi PNG·한국어 요약이, `code/NEDIS_all.zip`에 결과 묶음이 생성된다. ZIP 안의 자동 생성 노트북에는 실행한 분석 코드가 담긴다. 단계별 설명은 [연구 노트북](code/nedis-study.ipynb)에서 확인할 수 있다.
 
 | 폴더 | 내용 |
 |---|---|
 | [data/](data/README.md) | 자료 제공기관·이용 경로, 입력 변수, 연도·이송수단별 실제 집계 |
-| [code/](code/nedis-study.ipynb) | 연구 전 과정과 중복 점검, 실행에 필요한 패키지 목록 |
+| [code/](code/nedis-study.ipynb) | 전체 연구 코드와 단계별 설명, 실행에 필요한 패키지 목록 |
 | [visualization/](visualization/README.md) | 노트북에 저장된 그림 49개, 모델 평가·기여도 표, 학회 발표자료 PDF |
