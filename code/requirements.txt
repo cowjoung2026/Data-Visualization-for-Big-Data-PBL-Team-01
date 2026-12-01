@@ -1,0 +1,14 @@
+# 실행에 필요한 패키지. 원 실행 환경의 패키지 버전 전체는 기록되어 있지 않다.
+jupyterlab
+ipykernel
+ipython
+numpy
+pandas
+matplotlib>=3.6,<3.13
+scikit-learn>=1.2
+openpyxl
+koreanize-matplotlib
+lightgbm
+xgboost
+catboost
+shap
